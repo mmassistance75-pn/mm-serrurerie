@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="mur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#1e3a8a"/>
+    </linearGradient>
+    <linearGradient id="toit" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff1a2b"/>
+      <stop offset="1" stop-color="#b8000c"/>
+    </linearGradient>
+  </defs>
+  <!-- La cheminée, sous le toit -->
+  <rect x="338" y="96" width="38" height="62" rx="4" fill="url(#toit)"/>
+  <!-- Le toit : un chevron rouge -->
+  <path d="M58 248 L256 70 L454 248" fill="none" stroke="url(#toit)" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- La façade bleue -->
+  <path d="M108 262 L256 132 L404 262 L404 418 Q404 436 386 436 L126 436 Q108 436 108 418 Z" fill="url(#mur)"/>
+  <!-- MM fondus dans la façade : |\/|\/| , la jambe du milieu sert de porte -->
+  <path d="M152 404 L152 286 L204 350 L256 286 L308 350 L360 286 L360 404" fill="none" stroke="#fff" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M256 286 L256 404" stroke="#fff" stroke-width="28" stroke-linecap="round"/>
+  <!-- Le ruban bleu blanc rouge -->
+  <path d="M60 476 Q150 446 236 456" fill="none" stroke="#2563eb" stroke-width="20" stroke-linecap="round"/>
+  <path d="M276 456 Q362 446 452 476" fill="none" stroke="#e1000f" stroke-width="20" stroke-linecap="round"/>
+</svg>
