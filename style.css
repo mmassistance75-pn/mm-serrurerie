@@ -1,6 +1,6 @@
 @font-face{font-family:Inter;src:url(/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
 :root{--bleu:#1b3f9e;--nuit:#0a1a44;--encre:#131c36;--gris:#505b78;--rouge:#e1101f;--ciel:#eff3fb;--trait:#d5ddef;--doux:cubic-bezier(.2,.8,.2,1)}
-*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}[id]{scroll-margin-top:96px}
 body{margin:0;background:#fff;color:var(--encre);font:400 1.0625rem/1.6 Inter,system-ui,sans-serif;font-optical-sizing:auto}
 h1,h2,h3{margin:0;color:var(--nuit);font-weight:750;letter-spacing:-.03em;line-height:1.06;text-wrap:balance}
 h1,h2{word-spacing:.07em}h1{font-size:clamp(2.9rem,7.2vw,6rem);letter-spacing:-.04em;line-height:.98}h2{font-size:clamp(2rem,4.4vw,3.4rem)}h3{font-size:1.4rem;letter-spacing:-.02em;line-height:1.2}
